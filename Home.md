@@ -1,1 +1,3 @@
-Welcome to the PythonRepo wiki!
+# Dissolve Related plugin
+Existing QGIS Dissolve functions allow dissolving objects based on shared attribute. As a result you receive a new layer with multipart objects. Dissolve Related plugin dissolves only connected features. Thus, as a result you receive a layer, where only connected features are dissolved. The rest of features are intact - even if they share attribute values.
+There is also a dedicated to arc geometry function (keep arcs singlepart checkbox), which dissolves only arcs that are connected to up to two other arcs, related by common first or last node. It creates dissolved singlepart arcs. Multipart to singlepart QGIS function will not divide such objects to their previous state.
