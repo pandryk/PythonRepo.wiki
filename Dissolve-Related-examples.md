@@ -23,3 +23,7 @@ Let's zoom in...
 
 This time we get a new layer with features, that are dissolved only if they are connected and share "naz_rzeki" attribute value.
 ![9](https://user-images.githubusercontent.com/94178591/162727762-d0284a85-6780-443c-a3c5-e3edb1a4f56a.PNG)
+# Sample 5 - line layer with "keep arcs singlepart" selected.
+![10](https://user-images.githubusercontent.com/94178591/184080852-422f8825-5ecf-44a6-b10f-658c52e8a7a6.PNG)
+
+As a result we receive a layer with singlepart objects. Multipart to singlepart will not divide features to their previous state.
