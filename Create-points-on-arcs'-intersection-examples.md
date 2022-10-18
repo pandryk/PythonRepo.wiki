@@ -1,13 +1,8 @@
 # Algorithm 1 - intersect by first or last node of a source feature with first or last node of another arc.
-![1](https://user-images.githubusercontent.com/94178591/162725677-e3227820-3d16-4657-97ef-d61afc0df9d3.PNG)
-
-As a result we receive a layer with a single feature.
-![2](https://user-images.githubusercontent.com/94178591/162726139-ae2d8af4-10ab-4572-b28a-acb62543c45b.PNG)
+<img width="1380" alt="1" src="https://user-images.githubusercontent.com/94178591/196359157-ad65dc13-5523-416a-9b64-6d701e3da117.PNG">
 # Algorithm 2 - intersect by first or last node of a source feature with a body of another arc.
-![3](https://user-images.githubusercontent.com/94178591/162726406-130c4fa5-7cea-42f6-8da6-7e5902d0277e.PNG)
-
-![4](https://user-images.githubusercontent.com/94178591/162726610-2185570c-b14a-43f0-adc1-16f6a8f52d4a.PNG)
+<img width="1381" alt="2" src="https://user-images.githubusercontent.com/94178591/196359419-920db58a-1799-4982-bb06-33354eb386f6.PNG">
 # Algorithm 3 - intersect between bodies of different arcs.
-![5](https://user-images.githubusercontent.com/94178591/162726722-308b1ef2-cdae-4253-b3a2-72c2c166b38a.PNG)
-
+<img width="1380" alt="3" src="https://user-images.githubusercontent.com/94178591/196359487-2a26abee-81b1-4d46-906a-6dab45e6d759.PNG">
 # Algorithm 4 - self-intersection of the same arc.
+<img width="1381" alt="4" src="https://user-images.githubusercontent.com/94178591/196359507-f1d3c81c-b0af-4c62-bb2f-369f5c52f2f6.PNG">
